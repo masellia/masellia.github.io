@@ -1,6 +1,20 @@
 - year: 2026
   papers:
 
+  - title: Dynamics of a spinning secondary with scalar multipoles
+    authors: J. Lestingi, T. P. Sotiriou, A. Spiers, A. Maselli
+    arxiv: '2611.23426'
+    bibtex: |
+      @article{Lestingi:2026ufn,
+          author = "Lestingi, Jacopo and Sotiriou, Thomas P. and Spiers, Andrew and Maselli, Andrea",
+          title = "{Dynamics of a spinning secondary with scalar multipoles}",
+          eprint = "2611.23426",
+          archivePrefix = "arXiv",
+          primaryClass = "gr-qc",
+          month = "11",
+          year = "2026"
+      }
+
   - title: The significance of first post-adiabatic contributions for scalar charge measurements with intermediate and extreme mass ratio inspirals
     authors: S. Barsanti, O. Burke, A. Maselli, T. P. Sotiriou, A. Spiers, N. Warburton
     arxiv: '2607.09310'
