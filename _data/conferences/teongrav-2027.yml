@@ -43,6 +43,7 @@ scientific_committee:
 
 local_committee:
   - M. Arca Sedda
+  - M. Bellelli
   - R. Buscicchio
   - N. Grillo
   - M. Mariano
@@ -208,6 +209,8 @@ timetable:
 
 participants:
   - name: M. Arca Sedda
+    affiliation: GSSI
+  - name: M. Bellelli
     affiliation: GSSI
   - name: R. Buscicchio
     affiliation: GSSI
