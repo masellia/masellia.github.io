@@ -129,7 +129,7 @@ timetable:
         type: talk
         title: 'Magneto-rotational stellar explosions: the role of the nuclear equation of state and multimessenger signatures'
         speaker: Andrea Celati
-        affiliation: Università di Firenze e INFN
+        affiliation: University of Florence
         topic: astrophysics
       - time: 16:50–17:00
         type: talk
@@ -187,7 +187,7 @@ timetable:
         type: talk
         title: What’s going on inside neutron stars?
         speaker: Akshita Mittal
-        affiliation: Gran Sasso Science Institute
+        affiliation: GSSI
         topic: theory-numerics
       - time: 10:30–10:50
         type: break
@@ -226,7 +226,7 @@ timetable:
         type: talk
         title: Gravitational waves from a hierarchical triple system to the second post-Newtonian order
         speaker: Davide Panella
-        affiliation: Niels Bohr Institute (Center of Gravity) & Università degli Studi di Perugia
+        affiliation: Niels Bohr Institute & University of Perugia
         topic: theory-numerics
       - time: 12:10–12:20
         type: talk
@@ -259,19 +259,19 @@ timetable:
         type: talk
         title: 'Two Formalisms, One Dynamics: Comparing Lagrangian and Hamiltonian 1PN Secular Evolution of Hierarchical Triplets'
         speaker: Pietro Farina
-        affiliation: Università degli Studi di Napoli, Federico II
+        affiliation: University of Naples Federico II
         topic: theory-numerics
       - time: 14:40–14:50
         type: talk
         title: A potential-based approach to light rings in metric theories of gravity
         speaker: Sabatino Fatigati
-        affiliation: Università di Napoli Federico II - INFN Sezione di Napoli
+        affiliation: University of Naples Federico II
         topic: theory-numerics
       - time: 14:50–15:00
         type: talk
         title: 'Tidal Disruption of White Dwarfs from Intermediate Mass Black Holes: Analytical Approaches'
         speaker: Francesco Marzocco
-        affiliation: Università di Perugia; INFN sez. Perugia
+        affiliation: University of Perugia
         topic: theory-numerics
       - time: 15:00–15:10
         type: talk
@@ -283,13 +283,13 @@ timetable:
         type: talk
         title: 'Gravitational lensing of gravitational waves in the strong-field regime: the Penrose limit approach'
         speaker: Giacomo Finocchi
-        affiliation: University of Perugia, INFN
+        affiliation: University of Perugia
         topic: theory-numerics
       - time: 15:20–15:30
         type: talk
         title: 'Semi-agnostic inspiral modeling: the massless scalar case at leading post-Newtonian order'
         speaker: Dario Rossi
-        affiliation: University of Pisa and INFN
+        affiliation: University of Pisa
         topic: theory-numerics
       - time: 15:30–15:45
         type: talk
@@ -358,7 +358,7 @@ timetable:
         type: talk
         title: 'The Prejudice of Being Exotic: Probing Non-Kerr Signatures with Extreme Mass-Ratio Inspirals'
         speaker: Manuel Mariano
-        affiliation: Gran Sasso Science Institute
+        affiliation: GSSI, University of Aveiro
         topic: data-analysis
       - time: 10:10–10:20
         type: talk

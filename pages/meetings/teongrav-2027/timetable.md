@@ -57,7 +57,11 @@ conference_page: timetable
                     <span class="conference-slot-time">{{ slot.time }}</span>
                     <div>
                       <div class="conference-slot-title">
-                        {% if slot_topic %}<span class="conference-topic-marker" style="--topic-color: {{ slot_topic.color }}" title="{{ slot_topic.label }}" aria-label="{{ slot_topic.label }}"></span>{% endif %}
+                        {% if slot_topic %}
+                          <span class="conference-topic-marker" style="--topic-color: {{ slot_topic.color }}" title="{{ slot_topic.label }}" aria-label="{{ slot_topic.label }}"></span>
+                        {% elsif slot.type != 'talk' %}
+                          <span class="conference-topic-marker" style="--topic-color: var(--conference-accent)" aria-hidden="true"></span>
+                        {% endif %}
                         <h3>{{ slot.title }}</h3>
                       </div>
                       <p>{{ slot.speaker }}{% if slot.affiliation %} &middot; {{ slot.affiliation }}{% endif %}</p>
