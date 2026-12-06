@@ -53,7 +53,7 @@ conference_page: timetable
                   </div>
                 {% else %}
                   {% assign slot_topic = conference.talk_topics | where: 'id', slot.topic | first %}
-                  <article class="conference-slot">
+                  <article class="conference-slot{% if slot.type != 'talk' %} conference-slot-special conference-slot-{{ slot.type }}{% endif %}">
                     <span class="conference-slot-time">{{ slot.time }}</span>
                     <div>
                       <div class="conference-slot-title">

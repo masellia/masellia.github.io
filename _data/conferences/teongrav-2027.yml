@@ -71,140 +71,347 @@ timetable:
   - day: Day 1
     date: 9 February 2027
     blocks:
-      - label: Afternoon programme
-        time_range: 14:30–18:00
-        slots:
-          - time: 14:30–15:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 15:00–15:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 15:30–16:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 16:00–16:30
-            type: break
-            title: Coffee break
-          - time: 16:30–17:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 17:00–17:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 17:30–18:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
+    - label: Afternoon programme
+      time_range: 14:30–18:00
+      slots:
+      - time: 14:30–14:42
+        type: talk
+        title: What’s going on inside neutron stars?
+        speaker: Akshita Mittal
+        affiliation: Gran Sasso Science Institute
+        topic: theory-numerics
+      - time: 14:42–14:54
+        type: talk
+        title: Rotating Fermion Soliton Stars
+        speaker: Francesco Mattia Carone
+        affiliation: La Sapienza
+        topic: theory-numerics
+      - time: 14:54–15:06
+        type: talk
+        title: Gravitational waves from a hierarchical triple system to the second post-Newtonian order
+        speaker: Davide Panella
+        affiliation: Niels Bohr Institute (Center of Gravity) & Università degli Studi di Perugia
+        topic: theory-numerics
+      - time: 15:06–15:18
+        type: talk
+        title: Collapse or bounce? Dynamical accretion onto five-dimensional topological stars
+        speaker: Elena Calzolaio
+        affiliation: Sapienza Università di Roma
+        topic: theory-numerics
+      - time: 15:18–15:38
+        type: break
+        title: Coffee break
+      - time: 15:38–15:53
+        type: talk
+        title: Can One Hear the Absence of a Singularity?
+        speaker: Andrea Pierfrancesco Sanna
+        affiliation: INFN Sezione Roma 1
+        topic: theory-numerics
+      - time: 15:53–16:08
+        type: talk
+        title: Challenging the hoop conjecture with spinning pancakes and baguettes
+        speaker: Gerardo García Moreno
+        affiliation: Sapienza Universitá di Roma
+        topic: theory-numerics
+      - time: 16:08–16:23
+        type: talk
+        title: Nonlinear dynamics of black-hole microstates
+        speaker: Alexandru Dima
+        affiliation: Sapienza University of Rome
+        topic: theory-numerics
+      - time: 16:23–16:35
+        type: talk
+        title: Primordial black holes as dark matter candidates in higher dimensions with the memory burden effect
+        speaker: Simona Colasanti
+        affiliation: Sapienza Università di Roma e INFN
+        topic: theory-numerics
+      - time: 16:35–16:47
+        type: talk
+        title: Constraining PBH production in critical Starobinsky Higgs inflation
+        speaker: Pietro D'Annibali
+        affiliation: Sapienza university of Rome
+        topic: theory-numerics
+      - time: 16:47–16:59
+        type: talk
+        title: Spinning particles dynamics in Scalar-Tensor-Vector gravity
+        speaker: Alessandro Tiano
+        affiliation: Scuola Superiore Meridionale
+        topic: theory-numerics
+      - time: 17:00–18:00
+        type: plenary
+        title: TEONGRAV computational resources
+        speaker: Presentation and discussion
   - day: Day 2
     date: 10 February 2027
     blocks:
-      - label: Morning programme
-        time_range: 09:00–13:00
-        slots:
-          - time: 09:00–09:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 09:30–10:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 10:00–10:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 10:30–11:00
-            type: break
-            title: Coffee break
-          - time: 11:00–11:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 11:30–12:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 12:00–12:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 12:30–13:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-      - label: Afternoon programme
-        time_range: 14:30–18:00
-        slots:
-          - time: 14:30–15:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 15:00–15:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 15:30–16:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 16:00–16:30
-            type: break
-            title: Coffee break
-          - time: 16:30–17:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 17:00–17:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 17:30–18:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
+    - label: Morning programme
+      time_range: 09:00–13:00
+      slots:
+      - time: 09:00–09:15
+        type: talk
+        title: 'SINFONIA: Symplectic, slimpletic and magnusian neural flows for orbital numerical integration and acceleration'
+        speaker: Lidia J. Gomes Da Silva
+        affiliation: SISSA
+        topic: theory-numerics
+      - time: 09:15–09:30
+        type: talk
+        title: Why gravitational lensing has different (and unique) features for PTA band signals
+        speaker: Martin Pijnenburg
+        affiliation: University of Milano-Bicocca
+        topic: theory-numerics
+      - time: 09:30–09:42
+        type: talk
+        title: 'Two Formalisms, One Dynamics: Comparing Lagrangian and Hamiltonian 1PN Secular Evolution of Hierarchical Triplets'
+        speaker: Pietro Farina
+        affiliation: Università degli Studi di Napoli, Federico II
+        topic: theory-numerics
+      - time: 09:42–09:54
+        type: talk
+        title: A potential-based approach to light rings in metric theories of gravity
+        speaker: Sabatino Fatigati
+        affiliation: Università di Napoli Federico II - INFN Sezione di Napoli
+        topic: theory-numerics
+      - time: 09:54–10:06
+        type: talk
+        title: 'Tidal Disruption of White Dwarfs from Intermediate Mass Black Holes: Analytical Approaches'
+        speaker: Francesco Marzocco
+        affiliation: Università di Perugia; INFN sez. Perugia
+        topic: theory-numerics
+      - time: 10:06–10:18
+        type: talk
+        title: 'The Bardeen-Petterson effect: spin alignment of massive black holes and finite accretion disks'
+        speaker: Lisa Merlo
+        affiliation: University of Milano-Bicocca
+        topic: theory-numerics
+      - time: 10:18–10:30
+        type: talk
+        title: 'Gravitational lensing of gravitational waves in the strong-field regime: the Penrose limit approach'
+        speaker: Giacomo Finocchi
+        affiliation: University of Perugia, INFN
+        topic: theory-numerics
+      - time: 10:30–10:50
+        type: break
+        title: Coffee break
+      - time: 10:50–11:05
+        type: talk
+        title: 'Parametrized corrections to the Teukolsky equation: reflectivity and mode excitation'
+        speaker: Lodovico Capuano
+        affiliation: Università di Roma La Sapienza
+        topic: theory-numerics
+      - time: 11:05–11:20
+        type: talk
+        title: Nonlinear gravitational-wave memory from compact binaries at arbitrary eccentricity
+        speaker: Andrea Placidi
+        affiliation: University of Perugia
+        topic: theory-numerics
+      - time: 11:20–11:35
+        type: talk
+        title: Gravitational Quasi-Normal Modes of Regular Black Holes with a dS core
+        speaker: Marco Piva
+        affiliation: INFN Sezione di cagliari
+        topic: theory-numerics
+      - time: 11:35–11:47
+        type: talk
+        title: 'Semi-agnostic inspiral modeling: the massless scalar case at leading post-Newtonian order'
+        speaker: Dario Rossi
+        affiliation: University of Pisa and INFN
+        topic: theory-numerics
+      - time: 11:47–12:02
+        type: talk
+        title: Continuous gravitational waves from thermal mountains in magnetised neutron stars with the 3D code MATINS
+        speaker: Stefano Ascenzi
+        affiliation: GSSI
+        topic: astrophysics
+      - time: 12:02–12:17
+        type: talk
+        title: Probing the dynamical assembly of intermediate-mass black holes with gravitational waves
+        speaker: Lavinia Paiella
+        affiliation: GSSI
+        topic: astrophysics
+      - time: 12:17–12:32
+        type: talk
+        title: 'More Than a Sidekick: Secondary Black Holes in Hierarchical Mergers'
+        speaker: Cristiano Ugolini
+        affiliation: GSSI
+        topic: astrophysics
+      - time: 12:32–12:47
+        type: talk
+        title: 'Early Black Hole Growth via Super-Eddington Accretion: insights from High-Resolution Simulations'
+        speaker: Tommaso Zana
+        affiliation: Sapienza, University of Rome
+        topic: astrophysics
+      - time: 12:47–12:59
+        type: talk
+        title: 'Intermediate-mass black holes from runaway stellar collisions: a semi-analytic approach'
+        speaker: Filippo Simonato
+        affiliation: GSSI
+        topic: astrophysics
+    - label: Afternoon programme
+      time_range: 14:30–18:00
+      slots:
+      - time: 14:30–14:45
+        type: talk
+        title: Magnetised accretion on massive black hole binaries with general relativistic simulations
+        speaker: Giacomo Fedrigo
+        affiliation: University of Milano-Bicocca
+        topic: astrophysics
+      - time: 14:45–15:00
+        type: talk
+        title: End-to-end simulations of multi-messenger emission from binary neutron star mergers
+        speaker: Andrea Pavan
+        affiliation: INAF - Osservatorio Astronomico di Padova
+        topic: astrophysics
+      - time: 15:00–15:12
+        type: talk
+        title: Multimessenger emission from core-collapse supernovae
+        speaker: Matteo Bellelli
+        affiliation: GSSI
+        topic: astrophysics
+      - time: 15:12–15:24
+        type: talk
+        title: 'Magneto-rotational stellar explosions: the role of the nuclear equation of state and multimessenger signatures'
+        speaker: Andrea Celati
+        affiliation: Università di Firenze e INFN
+        topic: astrophysics
+      - time: 15:24–15:36
+        type: talk
+        title: Constraints on cosmological coupling of black holes from GWTC-4 data
+        speaker: Ilaria Usai
+        affiliation: UniCa - INFN Cagliari
+        topic: astrophysics
+      - time: 15:36–15:48
+        type: talk
+        title: Probing dark matter in binary pulsar systems through timing delays
+        speaker: Alessandro Mollicone
+        affiliation: University of Naples Federico II
+        topic: astrophysics
+      - time: 15:48–16:00
+        type: talk
+        title: Precision cosmology with Fast Radio Bursts
+        speaker: Matteo Pili
+        affiliation: INAF - OAC / Università degli Studi di Cagliari
+        topic: astrophysics
+      - time: 16:00–16:20
+        type: break
+        title: Coffee break
+      - time: 16:20–17:50
+        type: internal
+        title: TEONGRAV internal discussion
+        speaker: Coordinators
   - day: Day 3
     date: 11 February 2027
     blocks:
-      - label: Morning programme
-        time_range: 09:00–13:00
-        slots:
-          - time: 09:00–09:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 09:30–10:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 10:00–10:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 10:30–11:00
-            type: break
-            title: Coffee break
-          - time: 11:00–11:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 11:30–12:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 12:00–12:30
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
-          - time: 12:30–13:00
-            type: talk
-            title: Talk to be announced
-            speaker: TBA
+    - label: Morning programme
+      time_range: 09:00–13:00
+      slots:
+      - time: 09:00–09:15
+        type: talk
+        title: 'Localizing binary neutron stars with the Einstein Telescope: a full Bayesian comparison of the triangular and
+          2L configurations'
+        speaker: Filippo Santoliquido
+        affiliation: GSSI
+        topic: data-analysis
+      - time: 09:15–09:30
+        type: talk
+        title: Multi-dimensional population analysis of GW sources with Delaunay triangulation
+        speaker: Tristan Bruel
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 09:30–09:42
+        type: talk
+        title: Parameter estimation without waveform approximants / Gravitational wave data analysis without merger-ringdown
+          modelling
+        speaker: Matilde Garcia
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 09:42–09:54
+        type: talk
+        title: Quantifying the impact of finite catalogs on gravitational-wave population inference using a bootstrap approach
+        speaker: Alessia Corelli
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 09:54–10:06
+        type: talk
+        title: Population-level inference frameworks to disentangle environmental effects from GR deviations
+        speaker: Nicole Grillo
+        affiliation: GSSI
+        topic: data-analysis
+      - time: 10:06–10:18
+        type: talk
+        title: Bayesian labeling in Gravitational Wave parameter estimation
+        speaker: Giulia Cuomo
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 10:18–10:30
+        type: talk
+        title: 'Turning the likelihood around: gravitational-wave hierarchical inference from population samples'
+        speaker: Federico De Santi
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 10:30–10:50
+        type: break
+        title: Coffee break
+      - time: 10:50–11:02
+        type: talk
+        title: de Sitter Core
+        speaker: Romeo Felice Rosato
+        affiliation: Università di Roma La Sapienza
+        topic: data-analysis
+      - time: 11:02–11:14
+        type: talk
+        title: 'The Prejudice of Being Exotic: Probing Non-Kerr Signatures with Extreme Mass-Ratio Inspirals'
+        speaker: Manuel Mariano
+        affiliation: Gran Sasso Science Institute
+        topic: data-analysis
+      - time: 11:14–11:26
+        type: talk
+        title: Population inference of eccentric binary black holes using asymptotic constants of motion
+        speaker: Chiara Anselmo
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
+      - time: 11:26–11:38
+        type: talk
+        title: Measurability of High-Order Tidal Effects in Binary Neutron Stars with the Einstein Telescope / Impact of dynamical,
+          quadratic, and higher-order tidal effects on gravitational-wave observations of binary neutron stars
+        speaker: Andrea Valletta
+        affiliation: Sapienza, INFN
+        topic: data-analysis
+      - time: 11:38–11:53
+        type: talk
+        title: 'Multiband observations of asymmetric binaries with LISA and LGWA: prospects for fundamental physics'
+        speaker: Sara Gliorio
+        affiliation: Milano-Bicocca
+        topic: waveform-modelling
+      - time: 11:53–12:05
+        type: talk
+        title: 'Memoirs Of The Environment: Black-Hole Binaries As Tracers Of Dense Astrophysical Environments'
+        speaker: Luca Nagni
+        affiliation: GSSI
+        topic: waveform-modelling
+      - time: 12:05–12:17
+        type: talk
+        title: Modeling the Ringdown for Plunging Binaries
+        speaker: Laura Pezzella
+        affiliation: GSSI
+        topic: waveform-modelling
+      - time: 12:17–12:29
+        type: talk
+        title: Building Inspiral Waveforms with Astrophysical Environmental Effects
+        speaker: Charlotte Rizo
+        affiliation: GSSI, ENS Paris-Saclay
+        topic: waveform-modelling
+      - time: 12:29–12:41
+        type: talk
+        title: Extreme mass-ratio inspirals in generic anisotropic environments
+        speaker: Yuqian Zhao
+        affiliation: University of Rome
+        topic: waveform-modelling
+      - time: 12:41–12:53
+        type: talk
+        title: Toward a deeper understanding of horizon fluxes in noncircular binary black holes
+        speaker: Danilo Chiaramello
+        affiliation: University of Turin
+        topic: waveform-modelling
 
 participants:
   - name: M. Arca Sedda

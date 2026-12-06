@@ -1353,6 +1353,16 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   text-transform: uppercase;
 }
 
+.conference-slot-special {
+  border-left: 4px solid var(--conference-accent);
+  background: rgba(186, 59, 50, 0.06);
+}
+
+.conference-slot-plenary {
+  border-left-color: var(--conference-ink);
+  background: rgba(25, 25, 25, 0.04);
+}
+
 .conference-empty-state {
   position: relative;
   min-height: 360px;
