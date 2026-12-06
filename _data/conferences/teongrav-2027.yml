@@ -123,7 +123,7 @@ timetable:
         type: talk
         title: End-to-end simulations of multi-messenger emission from binary neutron star mergers
         speaker: Andrea Pavan
-        affiliation: INAF - Osservatorio Astronomico di Padova
+        affiliation: Padua Astronomical Observatory
         topic: astrophysics
       - time: 16:40–16:50
         type: talk
@@ -414,25 +414,129 @@ timetable:
         topic: waveform-modelling
 
 participants:
-  - name: M. Arca Sedda
+  - name: Chiara Anselmo
+    affiliation: University of Milano-Bicocca
+  - name: Stefano Ascenzi
     affiliation: GSSI
-  - name: M. Bellelli
+  - name: Matteo Bellelli
     affiliation: GSSI
-  - name: R. Buscicchio
+  - name: Tristan Bruel
+    affiliation: University of Milano-Bicocca
+  - name: Riccardo Buscicchio
     affiliation: GSSI
-  - name: N. Grillo
+  - name: Mariano Cadoni
+    affiliation: University of Cagliari
+  - name: Elena Calzolaio
+    affiliation: Sapienza University of Rome
+  - name: Lodovico Capuano
+    affiliation: Sapienza University of Rome
+  - name: Francesco Mattia Carone
+    affiliation: Sapienza University of Rome
+  - name: Andrea Celati
+    affiliation: University of Florence
+  - name: Danilo Chiaramello
+    affiliation: University of Turin
+  - name: Simona Colasanti
+    affiliation: Sapienza University of Rome
+  - name: Alessia Corelli
+    affiliation: University of Milano-Bicocca
+  - name: Giulia Cuomo
+    affiliation: University of Milano-Bicocca
+  - name: Pietro D'Annibali
+    affiliation: Sapienza University of Rome
+  - name: Alexandru Dima
+    affiliation: Sapienza University of Rome
+  - name: Pietro Farina
+    affiliation: University of Naples Federico II
+  - name: Sabatino Fatigati
+    affiliation: University of Naples Federico II
+  - name: Giacomo Fedrigo
+    affiliation: University of Milano-Bicocca
+  - name: Giacomo Finocchi
+    affiliation: University of Perugia
+  - name: Matilde Garcia
+    affiliation: University of Milano-Bicocca
+  - name: Davide Gerosa
+    affiliation: University of Milano-Bicocca
+  - name: Sara Gliorio
+    affiliation: Milano-Bicocca
+  - name: Nicole Grillo
     affiliation: GSSI
-  - name: M. Mariano
+  - name: Leonardo Gualtieri
+    affiliation: Sapienza University of Rome
+  - name: Mariafelicia De Laurentis
+    affiliation: University of Naples Federico II
+  - name: Manuel Mariano
+    affiliation: GSSI, University of Aveiro
+  - name: Francesco Marzocco
+    affiliation: University of Perugia
+  - name: Andrea Maselli
     affiliation: GSSI
-  - name: A. Maselli
+  - name: Lisa Merlo
+    affiliation: University of Milano-Bicocca
+  - name: Akshita Mittal
     affiliation: GSSI
-  - name: A. Mittal
+  - name: Alessandro Mollicone
+    affiliation: University of Naples Federico II
+  - name: Gerardo García Moreno
+    affiliation: Sapienza University of Rome
+  - name: Alessandro Nagar
+    affiliation: INFN Turin
+  - name: Luca Nagni
     affiliation: GSSI
-  - name: L. Nagni
+  - name: Marco Orselli
+    affiliation: University of Cagliari
+  - name: Lavinia Paiella
     affiliation: GSSI
-  - name: L. Pezzella
+  - name: Davide Panella
+    affiliation: Niels Bohr Institute & University of Perugia
+  - name: Paolo Pani
+    affiliation: Sapienza University of Rome
+  - name: Andrea Pavan
+    affiliation: Padua Astronomical Observatory
+  - name: Albino Perego
+    affiliation: University of Milano-Bicocca
+  - name: Laura Pezzella
     affiliation: GSSI
-  - name: C. Rizo-Crastes
+  - name: Martin Pijnenburg
+    affiliation: University of Milano-Bicocca
+  - name: Matteo Pili
+    affiliation: University of Cagliari
+  - name: Marco Piva
+    affiliation: University of Cagliari
+  - name: Andrea Placidi
+    affiliation: University of Perugia
+  - name: Charlotte Rizo
+    affiliation: GSSI, ENS Paris-Saclay
+  - name: Romeo Felice Rosato
+    affiliation: Sapienza University of Rome
+  - name: Dario Rossi
+    affiliation: University of Pisa
+  - name: Andrea Pierfrancesco Sanna
+    affiliation: Sapienza University of Rome
+  - name: Federico De Santi
+    affiliation: University of Milano-Bicocca
+  - name: Filippo Santoliquido
+    affiliation: GSSI
+  - name: Manuel Arca Sedda
+    affiliation: GSSI
+  - name: Lidia J. Gomes Da Silva
+    affiliation: SISSA
+  - name: Filippo Simonato
     affiliation: GSSI
   - name: J. Son
     affiliation: GSSI
+  - name: Alessandro Tiano
+    affiliation: Scuola Superiore Meridionale
+  - name: Cristiano Ugolini
+    affiliation: GSSI
+  - name: Ilaria Usai
+    affiliation: University of Cagliari
+  - name: Andrea Valletta
+    affiliation: Sapienza University of Rome
+  - name: Tommaso Zana
+    affiliation: Sapienza University of Rome
+  - name: Luca Del Zanna
+    affiliation: University of Florence
+  - name: Yuqian Zhao
+    affiliation: Sapienza University of Rome
