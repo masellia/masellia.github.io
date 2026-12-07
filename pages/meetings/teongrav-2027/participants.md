@@ -15,15 +15,16 @@ conference_page: participants
 
 <div class="conference-page-body">
   {% if conference.participants and conference.participants.size > 0 %}
-    <ul class="conference-participant-list">
+    <ol class="conference-participant-list">
       {% for participant in conference.participants %}
         <li>
+          <span class="conference-participant-number" aria-hidden="true">{{ forloop.index }}.</span>
           <strong>{% if participant.url %}<a href="{{ participant.url }}" target="_blank" rel="noopener noreferrer">{{ participant.name }}</a>{% else %}{{ participant.name }}{% endif %}</strong>
           <span class="conference-participant-separator" aria-hidden="true">&nbsp;-&nbsp;</span>
           <span class="conference-participant-affiliation">{{ participant.affiliation }}</span>
         </li>
       {% endfor %}
-    </ul>
+    </ol>
   {% else %}
     <section class="conference-empty-state">
       <div>

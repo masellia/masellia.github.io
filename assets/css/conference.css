@@ -1419,6 +1419,12 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   line-height: 1.45;
 }
 
+.conference-participant-number {
+  flex: 0 0 2rem;
+  color: var(--conference-accent);
+  font-variant-numeric: tabular-nums;
+}
+
 .conference-participant-affiliation {
   color: var(--conference-muted);
   text-align: left;
