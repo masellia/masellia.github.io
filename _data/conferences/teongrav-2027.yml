@@ -66,6 +66,10 @@ talk_topics:
   - id: astrophysics
     label: Astrophysics
     color: "#cde3d2"
+  - id: teongrav-session
+    label: TEONGRAV session
+    color: "#ba3b32"
+    show_in_legend: false
 
 timetable:
   - day: Day 1
@@ -141,6 +145,7 @@ timetable:
         type: plenary
         title: TEONGRAV computational resources
         speaker: Luca Del Zanna
+        topic: teongrav-session
   - day: Day 2
     date: 10 February 2027
     blocks:
@@ -311,6 +316,7 @@ timetable:
         type: internal
         title: TEONGRAV internal discussion
         speaker: Coordinators
+        topic: teongrav-session
   - day: Day 3
     date: 11 February 2027
     blocks:

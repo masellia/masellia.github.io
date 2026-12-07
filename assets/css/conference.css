@@ -1335,12 +1335,6 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   transform: translateY(0.05rem);
 }
 
-.conference-topic-marker-special {
-  display: inline-block;
-  background: var(--conference-accent);
-  border-color: var(--conference-accent);
-}
-
 .conference-slot p {
   margin: 0.25rem 0 0;
   color: var(--conference-muted);

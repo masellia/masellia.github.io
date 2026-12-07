@@ -24,10 +24,12 @@ conference_page: timetable
             <strong>Talk topics</strong>
             <ul>
               {% for topic in conference.talk_topics %}
-                <li>
-                  <span class="conference-topic-swatch" style="--topic-color: {{ topic.color }}" aria-hidden="true"></span>
-                  <span>{{ topic.label }}</span>
-                </li>
+                {% unless topic.show_in_legend == false %}
+                  <li>
+                    <span class="conference-topic-swatch" style="--topic-color: {{ topic.color }}" aria-hidden="true"></span>
+                    <span>{{ topic.label }}</span>
+                  </li>
+                {% endunless %}
               {% endfor %}
             </ul>
           </aside>
@@ -59,8 +61,6 @@ conference_page: timetable
                       <div class="conference-slot-title">
                         {% if slot_topic %}
                           <span class="conference-topic-marker" style="--topic-color: {{ slot_topic.color }}" title="{{ slot_topic.label }}" aria-label="{{ slot_topic.label }}"></span>
-                        {% elsif slot.type != 'talk' %}
-                          <span class="conference-topic-marker conference-topic-marker-special" style="display: inline-block; flex: 0 0 0.8rem; width: 0.8rem; height: 0.8rem; background: #ba3b32; border: 1px solid #ba3b32;" aria-hidden="true"></span>
                         {% endif %}
                         <h3>{{ slot.title }}</h3>
                       </div>
