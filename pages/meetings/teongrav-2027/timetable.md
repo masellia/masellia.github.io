@@ -60,7 +60,7 @@ conference_page: timetable
                         {% if slot_topic %}
                           <span class="conference-topic-marker" style="--topic-color: {{ slot_topic.color }}" title="{{ slot_topic.label }}" aria-label="{{ slot_topic.label }}"></span>
                         {% elsif slot.type != 'talk' %}
-                          <span class="conference-topic-marker" style="--topic-color: var(--conference-accent)" aria-hidden="true"></span>
+                          <span class="conference-topic-marker conference-topic-marker-special" aria-hidden="true"></span>
                         {% endif %}
                         <h3>{{ slot.title }}</h3>
                       </div>
