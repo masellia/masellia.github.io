@@ -42,7 +42,7 @@ scientific_committee:
 
 local_committee:
   - M. Arca Sedda
-  - M. Bellelli
+  - M. Ballelli
   - R. Buscicchio
   - N. Grillo
   - M. Mariano
@@ -137,7 +137,7 @@ timetable:
       - time: 17:00–17:10
         type: talk
         title: Multimessenger emission from core-collapse supernovae
-        speaker: Matteo Bellelli
+        speaker: Matteo Ballelli
         affiliation: GSSI
         topic: astrophysics
       - time: 17:10–17:20
@@ -330,8 +330,7 @@ timetable:
       slots:
       - time: 09:00–09:10
         type: talk
-        title: Parameter estimation without waveform approximants / Gravitational wave data analysis without merger-ringdown
-          modelling
+        title: Parameter estimation without waveform approximants
         speaker: Matilde Garcia
         affiliation: University of Milano-Bicocca
         topic: data-analysis
@@ -373,8 +372,7 @@ timetable:
         topic: data-analysis
       - time: 10:10–10:20
         type: talk
-        title: Measurability of High-Order Tidal Effects in Binary Neutron Stars with the Einstein Telescope / Impact of dynamical,
-          quadratic, and higher-order tidal effects on gravitational-wave observations of binary neutron stars
+        title: Measurability of High-Order Tidal Effects in Binary Neutron Stars with the Einstein Telescope
         speaker: Andrea Valletta
         affiliation: Sapienza University of Rome
         topic: data-analysis
@@ -425,19 +423,27 @@ timetable:
         topic: waveform-modelling
 
 participants:
+  - name: Giacomo Giovanni Amato
+    affiliation: University of Pisa
   - name: Chiara Anselmo
     affiliation: University of Milano-Bicocca
+  - name: Manuel Arca Sedda
+    affiliation: GSSI
   - name: Stefano Ascenzi
     affiliation: GSSI
-  - name: Matteo Bellelli
+  - name: Matteo Ballelli
     affiliation: GSSI
   - name: Tristan Bruel
     affiliation: University of Milano-Bicocca
+  - name: Niccolò Bucciantini
+    affiliation: INAF - Arcetri
   - name: Riccardo Buscicchio
     affiliation: GSSI
   - name: Mariano Cadoni
     affiliation: University of Cagliari
   - name: Elena Calzolaio
+    affiliation: Sapienza University of Rome
+  - name: Francesco Campanella
     affiliation: Sapienza University of Rome
   - name: Lodovico Capuano
     affiliation: Sapienza University of Rome
@@ -453,10 +459,20 @@ participants:
     affiliation: University of Milano-Bicocca
   - name: Giulia Cuomo
     affiliation: University of Milano-Bicocca
+  - name: Carlo Maria D'Agostino
+    affiliation: Sapienza University of Rome
   - name: Pietro D'Annibali
     affiliation: Sapienza University of Rome
+  - name: Mariafelicia De Laurentis
+    affiliation: University of Naples Federico II
+  - name: Federico De Santi
+    affiliation: University of Milano-Bicocca
+  - name: Luca Del Zanna
+    affiliation: University of Florence
   - name: Alexandru Dima
     affiliation: Sapienza University of Rome
+  - name: Massimo Dotti
+    affiliation: University of Milano-Bicocca
   - name: Pietro Farina
     affiliation: University of Naples Federico II
   - name: Sabatino Fatigati
@@ -465,18 +481,26 @@ participants:
     affiliation: University of Milano-Bicocca
   - name: Giacomo Finocchi
     affiliation: University of Perugia
+  - name: Daniele Gaggero
+    affiliation: INFN Pisa
   - name: Matilde Garcia
     affiliation: University of Milano-Bicocca
+  - name: Gerardo García Moreno
+    affiliation: Sapienza University of Rome
   - name: Davide Gerosa
     affiliation: University of Milano-Bicocca
   - name: Sara Gliorio
     affiliation: Milano-Bicocca
+  - name: Lidia J. Gomes Da Silva
+    affiliation: SISSA
   - name: Nicole Grillo
     affiliation: GSSI
   - name: Leonardo Gualtieri
-    affiliation: Sapienza University of Rome
-  - name: Mariafelicia De Laurentis
-    affiliation: University of Naples Federico II
+    affiliation: University of Pisa
+  - name: Pietro Laudenzi
+    affiliation: GSSI
+  - name: Massimo Mannarelli
+    affiliation: INFN - LNGS
   - name: Manuel Mariano
     affiliation: GSSI, University of Aveiro
   - name: Francesco Marzocco
@@ -489,14 +513,16 @@ participants:
     affiliation: GSSI
   - name: Alessandro Mollicone
     affiliation: University of Naples Federico II
-  - name: Gerardo García Moreno
-    affiliation: Sapienza University of Rome
+  - name: Riccardo Murgia
+    affiliation: University of Cagliari
   - name: Alessandro Nagar
     affiliation: INFN Turin
   - name: Luca Nagni
     affiliation: GSSI
   - name: Marco Orselli
     affiliation: University of Cagliari
+  - name: Costantino Pacilio
+    affiliation: Sapienza University of Rome
   - name: Lavinia Paiella
     affiliation: GSSI
   - name: Davide Panella
@@ -506,7 +532,7 @@ participants:
   - name: Andrea Pavan
     affiliation: Padua Astronomical Observatory
   - name: Albino Perego
-    affiliation: University of Milano-Bicocca
+    affiliation: University of Trento
   - name: Laura Pezzella
     affiliation: GSSI
   - name: Martin Pijnenburg
@@ -525,14 +551,8 @@ participants:
     affiliation: University of Pisa
   - name: Andrea Pierfrancesco Sanna
     affiliation: Sapienza University of Rome
-  - name: Federico De Santi
-    affiliation: University of Milano-Bicocca
   - name: Filippo Santoliquido
     affiliation: GSSI
-  - name: Manuel Arca Sedda
-    affiliation: GSSI
-  - name: Lidia J. Gomes Da Silva
-    affiliation: SISSA
   - name: Filippo Simonato
     affiliation: GSSI
   - name: Juhoon Son
@@ -547,7 +567,5 @@ participants:
     affiliation: Sapienza University of Rome
   - name: Tommaso Zana
     affiliation: Sapienza University of Rome
-  - name: Luca Del Zanna
-    affiliation: University of Florence
   - name: Yuqian Zhao
     affiliation: Sapienza University of Rome

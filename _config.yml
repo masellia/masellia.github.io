@@ -12,6 +12,12 @@ markdown: kramdown
 plugins:
   - jekyll-seo-tag
 
+exclude:
+  - registration.xlsx
+  - teongrav speakers .xlsx
+  - teongrav_schedule_prospect.xlsx
+  - teongrav_new.csv
+
 author:
   name: Andrea Maselli
   url: https://masellia.github.io/
