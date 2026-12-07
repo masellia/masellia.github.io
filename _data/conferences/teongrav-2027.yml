@@ -78,70 +78,75 @@ timetable:
     - label: Afternoon programme
       time_range: 14:30–18:00
       slots:
-      - time: 14:30–14:45
+      - time: 14:30–14:50
+        type: opening
+        title: Opening
+        speaker: Paolo Pani
+        topic: teongrav-session
+      - time: 14:50–15:05
         type: talk
         title: Continuous gravitational waves from thermal mountains in magnetised neutron stars with the 3D code MATINS
         speaker: Stefano Ascenzi
         affiliation: GSSI
         topic: astrophysics
-      - time: 14:45–15:00
+      - time: 15:05–15:20
         type: talk
         title: 'Early Black Hole Growth via Super-Eddington Accretion: insights from High-Resolution Simulations'
         speaker: Tommaso Zana
         affiliation: Sapienza University of Rome
         topic: astrophysics
-      - time: 15:00–15:10
+      - time: 15:20–15:40
+        type: break
+        title: Coffee break
+      - time: 15:40–15:50
         type: talk
         title: 'Intermediate-mass black holes from runaway stellar collisions: a semi-analytic approach'
         speaker: Filippo Simonato
         affiliation: GSSI
         topic: astrophysics
-      - time: 15:10–15:20
+      - time: 15:50–16:00
         type: talk
         title: Constraints on cosmological coupling of black holes from GWTC-4 data
         speaker: Ilaria Usai
         affiliation: University of Cagliari
         topic: astrophysics
-      - time: 15:20–15:40
-        type: break
-        title: Coffee break
-      - time: 15:40–15:55
+      - time: 16:00–16:15
         type: talk
         title: Probing the dynamical assembly of intermediate-mass black holes with gravitational waves
         speaker: Lavinia Paiella
         affiliation: GSSI
         topic: astrophysics
-      - time: 15:55–16:10
+      - time: 16:15–16:30
         type: talk
         title: Magnetised accretion on massive black hole binaries with general relativistic simulations
         speaker: Giacomo Fedrigo
         affiliation: University of Milano-Bicocca
         topic: astrophysics
-      - time: 16:10–16:25
+      - time: 16:30–16:45
         type: talk
         title: 'More Than a Sidekick: Secondary Black Holes in Hierarchical Mergers'
         speaker: Cristiano Ugolini
         affiliation: GSSI
         topic: astrophysics
-      - time: 16:25–16:40
+      - time: 16:45–17:00
         type: talk
         title: End-to-end simulations of multi-messenger emission from binary neutron star mergers
         speaker: Andrea Pavan
         affiliation: Padua Astronomical Observatory
         topic: astrophysics
-      - time: 16:40–16:50
+      - time: 17:00–17:10
         type: talk
         title: Multimessenger emission from core-collapse supernovae
         speaker: Matteo Bellelli
         affiliation: GSSI
         topic: astrophysics
-      - time: 16:50–17:00
+      - time: 17:10–17:20
         type: talk
         title: Precision cosmology with Fast Radio Bursts
         speaker: Matteo Pili
         affiliation: University of Cagliari
         topic: astrophysics
-      - time: 17:00–18:00
+      - time: 17:20–18:00
         type: plenary
         title: TEONGRAV computational resources
         speaker: Luca Del Zanna
