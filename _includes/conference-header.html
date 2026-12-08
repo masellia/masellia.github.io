@@ -9,7 +9,13 @@
 
     <nav class="conference-nav" aria-label="Conference navigation">
       <a href="{{ conference_root | relative_url }}"{% if page.conference_page == 'home' %} aria-current="page"{% endif %}>Home</a>
-      <a href="{{ conference_root | append: 'timetable/' | relative_url }}"{% if page.conference_page == 'timetable' %} aria-current="page"{% endif %}>Timetable</a>
+      <details class="conference-nav-dropdown">
+        <summary{% if page.conference_page == 'timetable' or page.conference_page == 'talks' %} aria-current="page"{% endif %}>Timetable</summary>
+        <div class="conference-nav-submenu">
+          <a href="{{ conference_root | append: 'timetable/' | relative_url }}"{% if page.conference_page == 'timetable' %} aria-current="page"{% endif %}>Schedule</a>
+          <a href="{{ conference_root | append: 'talks/' | relative_url }}"{% if page.conference_page == 'talks' %} aria-current="page"{% endif %}>Talk index</a>
+        </div>
+      </details>
       <a href="{{ conference_root | append: 'participants/' | relative_url }}"{% if page.conference_page == 'participants' %} aria-current="page"{% endif %}>Participants</a>
       {% if conference.information_pages %}
         <details class="conference-nav-dropdown">
