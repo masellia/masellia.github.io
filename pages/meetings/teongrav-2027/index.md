@@ -59,7 +59,12 @@ conference_page: home
       <p>{% if conference.registration_url %}<a class="conference-address" href="{{ conference.registration_url }}" target="_blank" rel="noopener noreferrer">Registration is open &mdash; register here.</a>{% else %}Registration details will be announced shortly.{% endif %}</p>
     </article>
     <article class="conference-placeholder-card">
-      <span>04 / Contact</span>
+      <span>04 / Conference dinner</span>
+      <h3>Dinner venue</h3>
+      <p><a class="conference-address" href="{{ '/meetings/teongrav-2027/conference-dinner/' | relative_url }}">The restaurant and address will be announced shortly.</a></p>
+    </article>
+    <article class="conference-placeholder-card">
+      <span>05 / Contact</span>
       <h3>Questions</h3>
       {% if conference.contacts and conference.contacts.size > 0 %}
         <div class="conference-contact-list">
