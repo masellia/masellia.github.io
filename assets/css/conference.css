@@ -1397,6 +1397,14 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
   transform: translateY(0.05rem);
 }
 
+.conference-talk-index-number {
+  flex: 0 0 2rem;
+  color: var(--conference-accent);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
 .conference-talk-index-speaker h3 {
   margin: 0;
   font-family: var(--conference-serif);
@@ -1406,12 +1414,12 @@ a.conference-poster-thumb-frame.has-image:focus-visible {
 }
 
 .conference-talk-index-title {
-  margin: 0.35rem 0 0 1.45rem;
+  margin: 0.35rem 0 0 4.1rem;
   line-height: 1.45;
 }
 
 .conference-talk-index-meta {
-  margin: 0.35rem 0 0 1.45rem;
+  margin: 0.35rem 0 0 4.1rem;
   color: var(--conference-muted);
   font-size: 0.78rem;
   line-height: 1.4;
