@@ -18,7 +18,6 @@ conference_page: talks
     <header class="conference-talk-index-header">
       <span>Alphabetical programme</span>
       <h2 id="conference-talk-index-title">Speakers and contributions</h2>
-#      <p>Talks are listed alphabetically by speaker surname. Abstracts can be added to each entry later.</p>
     </header>
 
     <ul class="conference-talk-index-list">
