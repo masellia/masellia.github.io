@@ -262,6 +262,12 @@ timetable:
         speaker: Simona Colasanti
         affiliation: Sapienza University of Rome
         topic: theory-numerics
+      - time: 12:50–13:00
+        type: talk
+        title: 'Rotating boson stars: beyond the fluid approximation'
+        speaker: Juhoon Son
+        affiliation: GSSI
+        topic: theory-numerics
     - label: Afternoon programme
       time_range: 14:30–18:00
       slots:
@@ -395,7 +401,8 @@ timetable:
         type: talk
         title: 'Multiband observations of asymmetric binaries with LISA and LGWA: prospects for fundamental physics'
         speaker: Sara Gliorio
-        affiliation: Milano-Bicocca
+        affiliation: University of Milano-Bicocca
+        topic: data-analysis
         topic: waveform-modelling
       - time: 11:15–11:25
         type: talk
@@ -490,7 +497,7 @@ participants:
   - name: Davide Gerosa
     affiliation: University of Milano-Bicocca
   - name: Sara Gliorio
-    affiliation: Milano-Bicocca
+    affiliation: University of Milano-Bicocca
   - name: Lidia J. Gomes Da Silva
     affiliation: SISSA
   - name: Nicole Grillo
