@@ -15,6 +15,7 @@ venue_postal: "67100 L'Aquila (AQ), Italy"
 venue_map_url: https://www.google.com/maps/search/?api=1&query=Via+Michele+Jacobucci+2%2C+67100+L%27Aquila+AQ%2C+Italy
 city: "L'Aquila, Italy"
 registration_url: https://docs.google.com/forms/d/e/1FAIpQLSeUIIONh-QNpLGqcERaHG4dMzSCeimaEW3bbNjW7-WaElj_Hg/viewform?usp=publish-editor
+registration_closed: true
 # Thumbnail appears next to the committees and links to the full-size image.
 poster_thumbnail: /assets/pdf/meetings/TEONGRAV_27.pdf
 poster_full: /assets/pdf/meetings/TEONGRAV_27.pdf
@@ -430,6 +431,8 @@ timetable:
         topic: waveform-modelling
 
 participants:
+  - name: Simone Abou Rachid
+    affiliation: Sapienza University of Rome
   - name: Giacomo Giovanni Amato
     affiliation: University of Pisa
   - name: Chiara Anselmo
@@ -456,6 +459,8 @@ participants:
     affiliation: Sapienza University of Rome
   - name: Francesco Mattia Carone
     affiliation: Sapienza University of Rome
+  - name: Gregorio Carullo
+    affiliation: University of Birmingham
   - name: Andrea Celati
     affiliation: University of Florence
   - name: Danilo Chiaramello
@@ -500,6 +505,8 @@ participants:
     affiliation: University of Milano-Bicocca
   - name: Lidia J. Gomes Da Silva
     affiliation: SISSA
+  - name: Gianluca Grignani
+    affiliation: University of Perugia
   - name: Nicole Grillo
     affiliation: GSSI
   - name: Leonardo Gualtieri
@@ -528,6 +535,8 @@ participants:
     affiliation: GSSI
   - name: Marco Orselli
     affiliation: University of Cagliari
+  - name: Marta Orselli
+    affiliation: Niels Bohr Institute & University of Perugia
   - name: Costantino Pacilio
     affiliation: Sapienza University of Rome
   - name: Lavinia Paiella
@@ -550,6 +559,8 @@ participants:
     affiliation: University of Cagliari
   - name: Andrea Placidi
     affiliation: University of Perugia
+  - name: Laura Proietti
+    affiliation: Sapienza University of Rome
   - name: Charlotte Rizo
     affiliation: GSSI, ENS Paris-Saclay
   - name: Romeo Felice Rosato

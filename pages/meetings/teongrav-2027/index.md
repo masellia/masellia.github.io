@@ -55,8 +55,8 @@ conference_page: home
     </article>
     <article class="conference-placeholder-card">
       <span>03 / Registration</span>
-      <h3>How to register</h3>
-      <p>{% if conference.registration_url %}<a class="conference-address" href="{{ conference.registration_url }}" target="_blank" rel="noopener noreferrer">Registration is open &mdash; register here.</a>{% else %}Registration details will be announced shortly.{% endif %}</p>
+      <h3>{% if conference.registration_closed %}Registration closed{% else %}How to register{% endif %}</h3>
+      <p>{% if conference.registration_closed %}Registration for TEONGRAV 2027 is now closed.{% elsif conference.registration_url %}<a class="conference-address" href="{{ conference.registration_url }}" target="_blank" rel="noopener noreferrer">Registration is open &mdash; register here.</a>{% else %}Registration details will be announced shortly.{% endif %}</p>
     </article>
     <article class="conference-placeholder-card">
       <span>04 / Conference dinner</span>

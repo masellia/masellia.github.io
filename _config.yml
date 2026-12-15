@@ -17,6 +17,7 @@ exclude:
   - teongrav speakers .xlsx
   - teongrav_schedule_prospect.xlsx
   - teongrav_new.csv
+  - teongrav_participants.csv
 
 author:
   name: Andrea Maselli
